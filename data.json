@@ -1,30 +1,30 @@
 {
-  "timestamp": 1797735162,
+  "timestamp": 1797765825,
   "status": "operational",
   "rates": {
     "bitcoin": {
-      "usd": 46679,
-      "usd_24h_change": -0.22429400733231836
+      "usd": 46384,
+      "usd_24h_change": -1.6551925574941266
     },
     "ethereum": {
-      "usd": 1549.27,
-      "usd_24h_change": -0.36410638343644613
+      "usd": 1546.77,
+      "usd_24h_change": -1.2815173139469316
     },
     "litecoin": {
-      "usd": 43.02,
-      "usd_24h_change": 1.2814217548302083
+      "usd": 42.77,
+      "usd_24h_change": -1.1273099969758864
     },
     "dogecoin": {
-      "usd": 0.04938115,
-      "usd_24h_change": -0.2682483510081188
+      "usd": 0.050027,
+      "usd_24h_change": -0.8990447390911659
     },
     "tron": {
-      "usd": 0.282114,
-      "usd_24h_change": 0.006326791411662986
+      "usd": 0.280384,
+      "usd_24h_change": -0.856192094005506
     },
     "tether": {
-      "usd": 0.999392,
-      "usd_24h_change": 0.02067776922528209
+      "usd": 0.999489,
+      "usd_24h_change": 0.015657397757070056
     }
   },
   "verified_code": "VIPEDGE",
